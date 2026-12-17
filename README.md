@@ -1,16 +1,49 @@
-# React + Vite
+# Primeira Igreja Batista em Jardim Gláucia
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Sobre o projeto
 
-Currently, two official plugins are available:
+Este projeto consiste no desenvolvimento de um site institucional para a Primeira Igreja Batista em Jardim Gláucia.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O objetivo é apresentar a igreja, compartilhar informações sobre sua história, divulgar a programação dos cultos e facilitar a comunicação com os visitantes.
 
-## React Compiler
+## Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
 
-## Expanding the Oxlint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Página inicial com apresentação da igreja.
+- Seção Quem Somos.
+- Programação dos cultos e reuniões.
+- Quadro de avisos.
+- Galeria de registros dos cultos.
+- Formulário de contato com validação dos campos.
+
+## Responsividade
+
+O site foi desenvolvido para se adaptar a diferentes tamanhos de tela, incluindo computadores, tablets e celulares.
+
+## Como executar o projeto
+
+1. Clone o repositório.
+2. Instale as dependências:
+
+```bash
+npm install
+```
+
+3. Inicie o servidor:
+
+```bash
+npm run dev
+```
+
+4. Acesse o endereço indicado no terminal.
+
+## Autoria
+
+Projeto acadêmico desenvolvido por Rayane Lopes.
