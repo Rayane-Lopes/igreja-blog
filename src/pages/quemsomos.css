@@ -1,0 +1,33 @@
+
+.quem-somos-banner {
+  background-color: #f2e5d4;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.quem-somos-banner h1 {
+  color: #51250b;
+  font-size: 36px;
+}
+
+.quem-somos-banner p {
+  color: #d8661c;
+  font-size: 18px;
+}
+
+.quem-somos-conteudo {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px 25px;
+}
+
+.quem-somos-conteudo h2 {
+  color: #51250b;
+  margin-top: 30px;
+}
+
+.quem-somos-conteudo p {
+  color: #66564b;
+  font-size: 17px;
+  line-height: 1.8;
+}

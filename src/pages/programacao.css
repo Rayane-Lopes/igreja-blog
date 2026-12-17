@@ -1,0 +1,50 @@
+
+.programacao-banner {
+  background-color: #f2e5d4;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.programacao-banner h1 {
+  color: #51250b;
+  font-size: 36px;
+}
+
+.programacao-banner p {
+  color: #d8661c;
+  font-size: 18px;
+}
+
+.programacao-conteudo,
+.avisos {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.programacao-conteudo h2,
+.avisos h2 {
+  color: #51250b;
+  margin-bottom: 30px;
+}
+
+.programacao-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: left;
+}
+
+.avisos {
+  background-color: #f8f1e8;
+}
+
+.avisos p {
+  color: #66564b;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .programacao-cards {
+    grid-template-columns: 1fr;
+  }
+}

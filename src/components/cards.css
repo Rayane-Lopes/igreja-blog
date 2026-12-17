@@ -1,0 +1,27 @@
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 4px solid #e87524;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card-categoria {
+  color: #d8661c;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  color: #51250b;
+  margin: 12px 0;
+  font-size: 20px;
+}
+
+.card p {
+  color: #66564b;
+  line-height: 1.6;
+  margin: 0;
+}

@@ -1,0 +1,73 @@
+
+.contato-banner {
+  background-color: #f2e5d4;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contato-banner h1 {
+  color: #51250b;
+  font-size: 36px;
+}
+
+.contato-banner p {
+  color: #d8661c;
+  font-size: 18px;
+}
+
+.contato-conteudo {
+  max-width: 650px;
+  margin: auto;
+  padding: 50px 25px;
+}
+
+.contato-conteudo h2 {
+  color: #51250b;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contato label {
+  color: #51250b;
+  font-weight: bold;
+}
+
+.contato input,
+.contato textarea {
+  padding: 13px;
+  border: 1px solid #d6c5b5;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.contato button {
+  background-color: #e87524;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contato button:hover {
+  background-color: #c85c17;
+}
+
+.mensagem-sucesso {
+  color: green;
+  font-weight: bold;
+}
+
+.mensagem-erro {
+  color: red;
+  font-weight: bold;
+}

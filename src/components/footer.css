@@ -1,0 +1,22 @@
+
+.footer {
+  background-color: #51250b;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.footer h3 {
+  margin: 0 0 8px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer span {
+  display: block;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #f2e5d4;
+}
